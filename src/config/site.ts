@@ -49,49 +49,41 @@ export const navigation = [
 export const differentials = [
   {
     title: "Diagnóstico preciso",
-    description:
-      "Identificação da origem do problema com conhecimento técnico e equipamentos de diagnóstico.",
+    description: "Investigação técnica para identificar a origem do problema.",
   },
   {
     title: "Transparência no atendimento",
-    description:
-      "Entenda o que seu veículo precisa e converse com a equipe sobre os serviços necessários.",
+    description: "Você entende o que o veículo precisa antes do serviço.",
   },
   {
     title: "Cuidado em cada reparo",
-    description:
-      "Atenção aos detalhes em serviços de manutenção e reparação mecânica.",
+    description: "Atenção aos detalhes em cada manutenção e reparo.",
   },
   {
     title: "Compromisso com você",
-    description:
-      "Atendimento responsável, organização e respeito aos prazos combinados.",
+    description: "Atendimento responsável e respeito aos prazos combinados.",
   },
 ] as const;
 
 export const serviceGroups = [
   {
     title: "Motor e injeção eletrônica",
-    description:
-      "Diagnóstico e manutenção dos sistemas responsáveis pelo funcionamento e desempenho do motor.",
+    description: "Diagnóstico e manutenção para o funcionamento do motor.",
     services: ["Motor", "Injeção eletrônica"],
   },
   {
     title: "Câmbio e embreagem",
-    description:
-      "Avaliação e reparação dos componentes responsáveis pela transmissão de força e funcionamento do conjunto de transmissão.",
+    description: "Avaliação e reparação do conjunto de transmissão.",
     services: ["Câmbio", "Embreagem"],
   },
   {
     title: "Freios e suspensão",
-    description:
-      "Manutenção de componentes essenciais para a estabilidade, o conforto e a segurança do seu veículo.",
+    description: "Manutenção para preservar estabilidade, conforto e segurança.",
     services: ["Freios", "Suspensão"],
   },
   {
     title: "Revisão e manutenção preventiva",
-    description:
-      "Cuidados periódicos para manter o funcionamento do veículo e ajudar a evitar problemas mecânicos.",
+    description: "Cuidados periódicos para prevenir problemas mecânicos.",
     services: ["Troca de óleo", "Revisão geral"],
   },
 ] as const;

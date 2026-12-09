@@ -428,12 +428,6 @@
     line-height: 1.65;
   }
 
-  .hero-kicker {
-    margin: 20px 0 0;
-    color: var(--on-dark-muted);
-    font-size: 13px;
-  }
-
   .differentials-section {
     background: var(--paper);
   }
@@ -511,34 +505,6 @@
     line-height: 1.7;
   }
 
-  .service-list {
-    margin-top: 32px;
-    border-top: 1px solid var(--line);
-    padding-top: 24px;
-  }
-
-  .service-list > span {
-    display: block;
-    color: var(--text-secondary);
-    font-size: 13px;
-    font-weight: 500;
-  }
-
-  .service-list ul {
-    display: flex;
-    margin: 12px 0 0;
-    padding: 0;
-    flex-wrap: wrap;
-    gap: 8px 24px;
-    list-style: none;
-  }
-
-  .service-list li {
-    color: var(--ink);
-    font-size: 15px;
-    font-weight: 650;
-  }
-
   .photo-frame {
     margin: 0;
     overflow: hidden;
@@ -564,7 +530,7 @@
     display: grid;
     border-top: 1px solid var(--line);
     padding-top: 32px;
-    grid-template-columns: 1fr 1.35fr 0.75fr;
+    grid-template-columns: 0.9fr 1.1fr;
     align-items: start;
     gap: 48px;
   }
@@ -573,18 +539,8 @@
     font-size: 24px;
   }
 
-  .service-row .service-text > p,
-  .service-row .service-list {
+  .service-row .service-text > p {
     margin-top: 0;
-  }
-
-  .service-row .service-list {
-    padding-top: 0;
-    border-top: 0;
-  }
-
-  .service-row .service-list ul {
-    flex-direction: column;
   }
 
   .service-feature-reverse {
@@ -645,7 +601,6 @@
     line-height: 1.75;
   }
 
-  .technical-copy p + p,
   .about-copy p + p {
     margin-top: 18px;
   }
@@ -700,14 +655,8 @@
     margin-top: 32px;
   }
 
-  .about-complement {
-    margin: 28px 0 32px;
-    border-left: 2px solid var(--brand);
-    padding-left: 18px;
-    color: var(--ink);
-    font-size: 16px;
-    font-weight: 600;
-    line-height: 1.65;
+  .about-content > .button {
+    margin-top: 32px;
   }
 
   .reviews-section {
@@ -801,11 +750,6 @@
     grid-template-columns: 0.75fr 1.25fr;
     align-items: start;
     gap: 100px;
-  }
-
-  .faq-layout .body-large {
-    max-width: 400px;
-    margin-top: 24px;
   }
 
   .faq-list {
@@ -1099,10 +1043,6 @@
     grid-template-columns: 1fr 1.2fr;
   }
 
-  .service-row .service-list {
-    grid-column: 2;
-  }
-
   .footer-main {
     gap: 32px;
   }
@@ -1130,8 +1070,7 @@
     grid-template-columns: 1fr;
   }
 
-  .differentials-intro .body-large,
-  .faq-layout .body-large {
+  .differentials-intro .body-large {
     max-width: 650px;
   }
 
@@ -1207,7 +1146,7 @@
   }
 
   .hero-section {
-    min-height: 90svh;
+    min-height: 94svh;
     margin: 0;
     border-radius: 0 0 18px 18px;
   }
@@ -1239,10 +1178,6 @@
   .hero-proof .rating-stars svg {
     width: 12px;
     height: 12px;
-  }
-
-  .hero-kicker {
-    font-size: 12px;
   }
 
   .differentials-layout {
@@ -1304,14 +1239,6 @@
     margin-top: 16px;
   }
 
-  .service-row .service-list {
-    margin-top: 24px;
-  }
-
-  .service-row .service-list ul {
-    flex-direction: row;
-  }
-
   .service-brake-photo {
     max-height: 540px;
   }
@@ -1339,11 +1266,15 @@
   }
 
   .about-photos {
-    gap: 14px;
+    grid-template-columns: 1fr;
+  }
+
+  .about-main-photo {
+    aspect-ratio: 4 / 5;
   }
 
   .about-secondary-photo {
-    margin-top: 36px;
+    display: none;
   }
 
   .photo-frame,

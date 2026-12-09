@@ -26,14 +26,6 @@ function ServiceText({
     <article className="service-text">
       <h3>{group.title}</h3>
       <p>{group.description}</p>
-      <div className="service-list">
-        <span>Serviços contemplados</span>
-        <ul>
-          {group.services.map((service) => (
-            <li key={service}>{service}</li>
-          ))}
-        </ul>
-      </div>
     </article>
   );
 }
@@ -66,12 +58,10 @@ export function Hero() {
         </div>
         <h1 id="hero-title">Mecânica de confiança para o seu carro.</h1>
         <p className="hero-copy">
-          Diagnóstico preciso, manutenção e reparação de veículos nacionais e
-          importados em Tubarão. Cuide do seu carro com uma equipe que valoriza
-          a transparência em cada serviço.
+          Manutenção e reparação de veículos nacionais e importados em Tubarão,
+          com diagnóstico preciso e transparência.
         </p>
         <WhatsAppLink>Agendar atendimento</WhatsAppLink>
-        <p className="hero-kicker">Linha leve e utilitários, gasolina e diesel.</p>
       </div>
     </section>
   );
@@ -86,9 +76,7 @@ export function Differentials() {
             Seu carro merece uma oficina em que você possa confiar.
           </h2>
           <p className="body-large">
-            Da identificação do problema à entrega do veículo, você conta com
-            atendimento profissional, explicações claras e cuidado em cada etapa
-            do serviço.
+            Atendimento claro e cuidado técnico do diagnóstico à entrega.
           </p>
         </Reveal>
         <Reveal className="differentials-grid">
@@ -113,8 +101,7 @@ export function Services() {
         <Reveal className="section-heading-split">
           <h2 className="section-title">O cuidado que seu veículo precisa.</h2>
           <p className="body-large">
-            Da revisão preventiva aos reparos mecânicos mais complexos, encontre
-            o atendimento necessário para manter seu veículo em boas condições.
+            Manutenção preventiva e reparos mecânicos em um só lugar.
           </p>
         </Reveal>
 
@@ -175,15 +162,8 @@ export function TechnicalCapacity() {
           </h2>
           <div className="technical-copy">
             <p>
-              Cada veículo possui suas particularidades. Na Júnior Car, a
-              avaliação e a manutenção são realizadas com atenção aos
-              componentes, ao funcionamento dos sistemas e às necessidades de
-              cada automóvel.
-            </p>
-            <p>
-              Atendemos veículos nacionais e importados, incluindo modelos de
-              diferentes marcas e tecnologias, sempre buscando identificar o
-              problema antes de definir o serviço necessário.
+              Avaliamos as particularidades de cada veículo para identificar o
+              problema e definir o serviço necessário.
             </p>
           </div>
           <ul className="technical-list">
@@ -239,24 +219,14 @@ export function About() {
           <h2 className="section-title">Conheça a Júnior Car.</h2>
           <div className="about-copy">
             <p>
-              Localizada no bairro São Martinho, em Tubarão, a Júnior Car Auto
-              Mecânica oferece serviços de manutenção e reparação automotiva
-              para veículos nacionais e importados.
+              Localizada no bairro São Martinho, em Tubarão, a Júnior Car atende
+              veículos nacionais e importados.
             </p>
             <p>
-              Desde 2021, a empresa atua com foco em atendimento profissional,
-              transparência e cuidado com cada veículo.
-            </p>
-            <p>
-              Aqui, você encontra uma equipe que entende a importância de manter
-              seu carro em boas condições e valoriza a confiança construída a
-              cada atendimento.
+              Desde 2021, a empresa atua com atendimento profissional,
+              transparência e cuidado em cada serviço.
             </p>
           </div>
-          <p className="about-complement">
-            Sua oficina em Tubarão para manutenção preventiva, diagnóstico e
-            reparação mecânica.
-          </p>
           <a
             href={siteConfig.mapsUrl}
             target="_blank"
@@ -320,9 +290,6 @@ export function Faq() {
       <div className="content-shell faq-layout">
         <Reveal>
           <h2 className="section-title">Perguntas frequentes.</h2>
-          <p className="body-large">
-            Informações importantes antes de conversar com nossa equipe.
-          </p>
         </Reveal>
         <Reveal className="faq-list">
           {faqs.map((item, index) => {
@@ -451,10 +418,7 @@ export function FinalConversion() {
     <section className="conversion-section">
       <Reveal className="content-shell conversion-content">
         <h2>Seu carro precisa de atenção?</h2>
-        <p>
-          Converse com nossa equipe, explique o que está acontecendo com seu
-          veículo e descubra como podemos ajudar.
-        </p>
+        <p>Conte o que está acontecendo com seu veículo e fale com nossa equipe.</p>
         <WhatsAppLink>Agendar atendimento pelo WhatsApp</WhatsAppLink>
       </Reveal>
     </section>
