@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture
+
+- The institutional website is a single `/` route composed of section components, with verified business content and contact settings centralized in `src/config/site.ts` so public information stays consistent.
