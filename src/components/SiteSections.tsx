@@ -41,15 +41,21 @@ function ServiceText({
 export function Hero() {
   return (
     <section id="inicio" className="hero-section" aria-labelledby="hero-title">
-      <img
-        src="/images/hero-bmw-grafite.jpg"
-        alt="BMW escuro em um ambiente automotivo com iluminação discreta"
-        width="1792"
-        height="1008"
-        className="hero-image"
-        fetchPriority="high"
-        decoding="async"
-      />
+      <picture>
+        <source
+          media="(max-width: 767px)"
+          srcSet="/images/hero-bmw-grafite-vertical.jpg"
+        />
+        <img
+          src="/images/hero-bmw-grafite.jpg"
+          alt="BMW grafite em um ambiente automotivo com iluminação discreta"
+          width="1792"
+          height="1008"
+          className="hero-image"
+          fetchPriority="high"
+          decoding="async"
+        />
+      </picture>
       <div className="hero-overlay" />
       <div className="hero-content content-shell">
         <div className="hero-proof">
@@ -118,8 +124,8 @@ export function Services() {
             <img
               src="/images/bmw-motor-aberto.jpg"
               alt="BMW com capô aberto durante manutenção do motor na Júnior Car"
-              width="1150"
-              height="848"
+              width="1462"
+              height="1076"
               loading="lazy"
               decoding="async"
             />
@@ -135,8 +141,8 @@ export function Services() {
             <img
               src="/images/freio-porsche.jpg"
               alt="Pinça de freio vermelha Porsche durante serviço de manutenção"
-              width="648"
-              height="851"
+              width="1094"
+              height="1438"
               loading="lazy"
               decoding="async"
             />
@@ -191,8 +197,8 @@ export function TechnicalCapacity() {
             <img
               src="/images/correntes-motor.jpg"
               alt="Sistema de correntes de distribuição de um motor em manutenção"
-              width="1170"
-              height="866"
+              width="1459"
+              height="1078"
               loading="lazy"
               decoding="async"
             />
@@ -210,10 +216,10 @@ export function About() {
         <Reveal className="about-photos">
           <figure className="photo-frame about-main-photo">
             <img
-              src="/images/bmw-elevador.jpg"
-              alt="BMW no elevador dentro da estrutura da Júnior Car em Tubarão"
-              width="652"
-              height="845"
+              src="/images/veiculo-elevador.jpg"
+              alt="Volkswagen suspenso no elevador dentro da estrutura da Júnior Car em Tubarão"
+              width="1102"
+              height="1428"
               loading="lazy"
               decoding="async"
             />
@@ -222,8 +228,8 @@ export function About() {
             <img
               src="/images/interior-oficina.jpg"
               alt="Interior da oficina Júnior Car com veículos Land Rover"
-              width="487"
-              height="857"
+              width="946"
+              height="1663"
               loading="lazy"
               decoding="async"
             />

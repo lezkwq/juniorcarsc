@@ -37,9 +37,9 @@ describe("Conteúdo comercial da Júnior Car", () => {
     ]);
   });
 
-  it("usa as coordenadas reais no link oficial do mapa", () => {
+  it("usa o link exato da Júnior Car em todos os acessos ao Google Maps", () => {
     expect(siteConfig.mapsUrl).toBe(
-      "https://www.google.com/maps/search/?api=1&query=-28.4457055%2C-49.0260052",
+      "https://www.google.com/maps/place/J%C3%BAnior+Car+Auto+Mec%C3%A2nica/@-28.4455578,-49.0258142,15z/data=!4m15!1m8!3m7!1s0x952143767300c151:0xf5e673f27e45ca37!2sJ%C3%BAnior+Car+Auto+Mec%C3%A2nica!8m2!3d-28.4457055!4d-49.0260052!10e1!16s%2Fg%2F11zcjg4kms!3m5!1s0x952143767300c151:0xf5e673f27e45ca37!8m2!3d-28.4457055!4d-49.0260052!16s%2Fg%2F11zcjg4kms?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D",
     );
   });
 });
