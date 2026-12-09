@@ -47,6 +47,8 @@
   --whatsapp: oklch(0.760953 0.20146 149.74);
   --on-dark-muted: oklch(0.82 0 89.876);
   --footer-muted: oklch(0.68 0 89.876);
+  --service-filter: oklch(0.177638 0 89.876 / 68%);
+  --service-divider: oklch(1 0 89.876 / 28%);
   --background: var(--paper);
   --foreground: var(--ink);
   --card: var(--paper);
@@ -471,7 +473,75 @@
   }
 
   .services-section {
-    background: var(--surface);
+    background: var(--ink);
+  }
+
+  .service-backdrop {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    min-height: 680px;
+    align-items: center;
+    overflow: hidden;
+    color: var(--paper);
+  }
+
+  .service-background-image,
+  .service-background-filter {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+  }
+
+  .service-background-image {
+    object-fit: cover;
+    object-position: center 48%;
+  }
+
+  .service-background-filter {
+    background: var(--service-filter);
+  }
+
+  .service-backdrop-brakes {
+    min-height: 600px;
+  }
+
+  .service-backdrop-brakes .service-background-image {
+    object-position: center 56%;
+  }
+
+  .service-backdrop-content {
+    padding-block: 88px;
+  }
+
+  .service-overlay-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 64px;
+  }
+
+  .service-overlay-grid .service-text {
+    min-width: 0;
+    border-top: 1px solid var(--service-divider);
+    padding-top: 24px;
+  }
+
+  .service-backdrop .section-title,
+  .service-backdrop .service-text h3,
+  .service-backdrop .services-contact p {
+    color: var(--paper);
+  }
+
+  .service-backdrop .body-large,
+  .service-backdrop .service-text > p,
+  .service-backdrop .service-list {
+    color: var(--on-dark-muted);
+  }
+
+  .service-backdrop .services-contact {
+    border-color: var(--service-divider);
   }
 
   .section-heading-split {
@@ -1145,6 +1215,28 @@
 }
 
 @media (max-width: 767px) {
+  .service-backdrop,
+  .service-backdrop-brakes {
+    min-height: 0;
+  }
+
+  .service-backdrop-content {
+    padding-block: 64px;
+  }
+
+  .service-overlay-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .service-backdrop-engine .service-background-image {
+    object-position: 55% center;
+  }
+
+  .service-backdrop-brakes .service-background-image {
+    object-position: 42% center;
+  }
+
   .content-shell,
   .header-inner {
     width: calc(100% - 40px);

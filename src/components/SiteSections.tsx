@@ -106,8 +106,19 @@ export function Services() {
   const [engine, transmission, brakes, maintenance] = serviceGroups;
 
   return (
-    <section id="servicos" className="section-padding services-section">
-      <div className="content-shell">
+    <section id="servicos" className="services-section">
+      <div className="service-backdrop service-backdrop-engine">
+        <img
+          className="service-background-image"
+          src="/images/bmw-motor-aberto.jpg"
+          alt="BMW com capô aberto durante manutenção do motor na Júnior Car"
+          width="1462"
+          height="1076"
+          loading="lazy"
+          decoding="async"
+        />
+        <div className="service-background-filter" />
+        <div className="content-shell service-backdrop-content">
         <Reveal className="section-heading-split">
           <h2 className="section-title">O cuidado que seu veículo precisa.</h2>
           <p className="body-large">
@@ -116,48 +127,37 @@ export function Services() {
           </p>
         </Reveal>
 
-        <Reveal className="service-feature">
+        <Reveal className="service-overlay-grid">
           <ServiceText group={engine} />
-          <figure className="photo-frame service-engine-photo">
-            <img
-              src="/images/bmw-motor-aberto.jpg"
-              alt="BMW com capô aberto durante manutenção do motor na Júnior Car"
-              width="1462"
-              height="1076"
-              loading="lazy"
-              decoding="async"
-            />
-          </figure>
-        </Reveal>
-
-        <Reveal className="service-row">
           <ServiceText group={transmission} />
         </Reveal>
+        </div>
+      </div>
 
-        <Reveal className="service-feature service-feature-reverse">
-          <figure className="photo-frame service-brake-photo">
-            <img
-              src="/images/freio-porsche.jpg"
-              alt="Pinça de freio vermelha Porsche durante serviço de manutenção"
-              width="1094"
-              height="1438"
-              loading="lazy"
-              decoding="async"
-            />
-          </figure>
+      <div className="service-backdrop service-backdrop-brakes">
+        <img
+          className="service-background-image"
+          src="/images/freio-porsche.jpg"
+          alt="Pinça de freio vermelha Porsche durante serviço de manutenção"
+          width="1094"
+          height="1438"
+          loading="lazy"
+          decoding="async"
+        />
+        <div className="service-background-filter" />
+        <div className="content-shell service-backdrop-content">
+        <Reveal className="service-overlay-grid">
           <ServiceText group={brakes} />
-        </Reveal>
-
-        <Reveal className="service-row">
           <ServiceText group={maintenance} />
         </Reveal>
 
         <Reveal className="services-contact">
           <p>Precisa de ajuda para identificar o problema do seu carro?</p>
-          <WhatsAppLink className="button button-dark">
+          <WhatsAppLink>
             Conversar com a equipe
           </WhatsAppLink>
         </Reveal>
+        </div>
       </div>
     </section>
   );

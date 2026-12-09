@@ -1,5 +1,8 @@
 # Website Júnior Car
 
+- [x] Apresentar os serviços sobre duas fotos amplas com filtro preto, preservando todos os textos
+- [x] Conferir enquadramento e leitura das duas faixas no desktop e no celular
+
 - [x] Ler briefing, referências e identificar fotografias reais
 - [x] Criar e otimizar imagem conceitual da abertura
 - [x] Usar somente arquivos JPG e PNG, sem ponteiros JSON no código
